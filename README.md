@@ -18,3 +18,4 @@ Computer Vision Laboratory Works and Assignments.
 - **Lab Mid:** [HOG vs SIFT on Blood-Cell Images](lab-mid/HOG_vs_SIFT_BloodCells/)
 - **Lab 09:** [Psychological State Analysis Using Multimodal AI](lab09/)
 - **Lab 10:** [Comparative Implementation of Machine Learning Regression Algorithms](lab10/README.md)
+- **Lab 12:** [CNN Feature Visualization, Parameter Audit & Critical Analysis](lab-12/README.md)

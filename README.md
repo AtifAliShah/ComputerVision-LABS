@@ -20,3 +20,4 @@ Computer Vision Laboratory Works and Assignments.
 - **Lab 10:** [Comparative Implementation of Machine Learning Regression Algorithms](lab10/README.md)
 - **Lab 12:** [CNN Feature Visualization, Parameter Audit & Critical Analysis](lab-12/README.md)
 - **Lab 13:** [Vision Transformer (ViT) vs CNN: Inductive Bias & Patch Shuffling](lab-13/)
+- **Lab 14:** [Multi-Scale Ulcer Detection Under Specular Reflections](lab%2014/)

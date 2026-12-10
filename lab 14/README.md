@@ -20,7 +20,6 @@ Run all notebook cells on CPU. A linear SVM scans two window sizes using HOG and
 
 **AP at IoU 0.50 was 0.988** on 48 synthetic targets. Repeated layouts simplify the task. No clinical images, pedestrian training, CNN or transformer benchmarks were used.
 
-Adapted from [Muhammad Bilal Butt's Lab 14](https://github.com/TheBilalButt/Computer-Vision-Labs/tree/main/lab%2014).
 ## Assessment Questions
 
 <details><summary>Why can NMS erase a real neighbor?</summary>
